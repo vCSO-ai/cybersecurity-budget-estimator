@@ -1,0 +1,28 @@
+{
+  "name": "cybersecurity-budget-estimator",
+  "version": "1.0.0",
+  "description": "Estimate cybersecurity budget allocation based on company size, industry, revenue, and risk profile",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/test.js"
+  },
+  "keywords": [
+    "cybersecurity",
+    "budget",
+    "ciso",
+    "fractional-ciso",
+    "security-spending",
+    "benchmark",
+    "cost-estimation"
+  ],
+  "author": "vCSO.ai <contact@vcso.ai>",
+  "license": "MIT",
+  "homepage": "https://vcso.ai/learn/virtual-ciso-cost/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vCSO-ai/cybersecurity-budget-estimator"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

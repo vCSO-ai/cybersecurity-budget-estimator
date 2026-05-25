@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cybersecurity-budget-estimator"
+version = "1.0.0"
+description = "Estimate cybersecurity budget allocation based on company size, industry, revenue, and risk profile"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "vCSO.ai", email = "contact@vcso.ai" },
+]
+keywords = [
+    "cybersecurity",
+    "budget",
+    "ciso",
+    "fractional-ciso",
+    "security-spending",
+    "benchmark",
+    "cost-estimation",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Information Technology",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://vcso.ai/learn/virtual-ciso-cost/"
+Documentation = "https://vcso.ai/learn/what-is-a-fractional-ciso/"
+Repository = "https://github.com/vCSO-ai/cybersecurity-budget-estimator"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
